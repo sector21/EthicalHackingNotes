@@ -28,7 +28,7 @@
 | nithin811 | [nithin811](https://github.com/nithin811) | 19 | PASS |
 | NITHEE-11 | [NITHEE-11](https://github.com/NITHEE-11) | 14 | PASS |
 | Nandana-19 | [Nandana-19](https://github.com/Nandana-19) | 6 | PASS |
-| Kavin-cse | [Kavin-cse](https://github.com/Kavin-cse) | 31 | PASS |
+| Kavin-cse | [Kavin-cse](https://github.com/Kavin-cse) | 32 | PASS |
 | SharonC-droid | [SharonC-droid](https://github.com/SharonC-droid) | 11 | PASS |
 | dan-jose2006 | [dan-jose2006](https://github.com/dan-jose2006) | 23 | PASS |
 | Joel-jarn | [Joel-jarn](https://github.com/Joel-jarn) | 25 | PASS |
@@ -45,7 +45,7 @@
 | Nikshitha2896 | [Nikshitha2896](https://github.com/Nikshitha2896) | 11 | PASS |
 | SnehaT23 | [SnehaT23](https://github.com/SnehaT23) | 17 | PASS |
 | tanushree-2006 | [tanushree-2006](https://github.com/tanushree-2006) | 10 | PASS |
-| alvinjobi4 | [alvinjobi4](https://github.com/alvinjobi4) | 18 | FAIL |
+| alvinjobi4 | [alvinjobi4](https://github.com/alvinjobi4) | 19 | FAIL |
 | A-M-K-x | [A-M-K-x](https://github.com/A-M-K-x) | 7 | FAIL |
 | samuelbiju13 | [samuelbiju13](https://github.com/samuelbiju13) | 12 | PASS |
 | joshuasantoshh | [joshuasantoshh](https://github.com/joshuasantoshh) | 21 | FAIL |
@@ -55,8 +55,8 @@
 | Sankeeth-23 | [Sankeeth-23](https://github.com/Sankeeth-23) | 6 | PASS |
 | AvrelPinto | [AvrelPinto](https://github.com/AvrelPinto) | 7 | PASS |
 | Melwin-Thomas | [Melwin-Thomas](https://github.com/Melwin-Thomas) | 11 | PASS |
-| AlenSaijo | [AlenSaijo](https://github.com/AlenSaijo) | 10 | PASS |
-| JohnJoby2006 | [JohnJoby2006](https://github.com/JohnJoby2006) | 17 | PASS |
+| AlenSaijo | [AlenSaijo](https://github.com/AlenSaijo) | 11 | PASS |
+| JohnJoby2006 | [JohnJoby2006](https://github.com/JohnJoby2006) | 18 | PASS |
 | Sreesanth200677 | [Sreesanth200677](https://github.com/Sreesanth200677) | 9 | PASS |
 | Ashweljohn | [Ashweljohn](https://github.com/Ashweljohn) | 20 | PASS |
 | Tiswin-Saji | [Tiswin-Saji](https://github.com/Tiswin-Saji) | 10 | PASS |
@@ -100,6 +100,6 @@
 | elizamiriampaul | [elizamiriampaul](https://github.com/elizamiriampaul) | 11 | PASS |
 | lijo6666 | [lijo6666](https://github.com/lijo6666) | 9 | PASS |
 | moonknight96 | [moonknight96](https://github.com/moonknight96) | 3 | FAIL |
-| Istiaq-Alam | [Istiaq-Alam](https://github.com/Istiaq-Alam) | 70 | FAIL |
+| Istiaq-Alam | [Istiaq-Alam](https://github.com/Istiaq-Alam) | 69 | FAIL |
 | bbpatil | [bbpatil](https://github.com/bbpatil) | 551 | FAIL |
 | abinshajumi7 | [abinshajumi7](https://github.com/abinshajumi7) | 15 | FAIL |
