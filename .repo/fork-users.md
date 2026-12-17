@@ -1,13 +1,13 @@
 | Profile Name | Username | Repo Count | EthicalHackingNotes-Christ Check |
 |---|---|---|---|
 | Ebinesh-03 | [Ebinesh-03](https://github.com/Ebinesh-03) | 5 | PASS |
-| JuliusDude | [JuliusDude](https://github.com/JuliusDude) | 39 | PASS |
+| JuliusDude | [JuliusDude](https://github.com/JuliusDude) | 40 | PASS |
 | SankaraNarayananS18 | [SankaraNarayananS18](https://github.com/SankaraNarayananS18) | 12 | PASS |
 | JDANIELRAJ007 | [JDANIELRAJ007](https://github.com/JDANIELRAJ007) | 12 | PASS |
 | Aaron-VS | [Aaron-VS](https://github.com/Aaron-VS) | 13 | PASS |
 | Abel0606 | [Abel0606](https://github.com/Abel0606) | 15 | PASS |
 | Umeshwarkumar | [Umeshwarkumar](https://github.com/Umeshwarkumar) | 25 | PASS |
-| jonvikboi | [jonvikboi](https://github.com/jonvikboi) | 32 | PASS |
+| jonvikboi | [jonvikboi](https://github.com/jonvikboi) | 33 | PASS |
 | EVAN-KS | [EVAN-KS](https://github.com/EVAN-KS) | 4 | PASS |
 | Soumya-code-ai | [Soumya-code-ai](https://github.com/Soumya-code-ai) | 15 | PASS |
 | Dineshbaburs | [Dineshbaburs](https://github.com/Dineshbaburs) | 23 | PASS |
@@ -19,7 +19,7 @@
 | SanMaria28 | [SanMaria28](https://github.com/SanMaria28) | 29 | PASS |
 | shaundx5 | [shaundx5](https://github.com/shaundx5) | 12 | PASS |
 | Patrick-Pio | [Patrick-Pio](https://github.com/Patrick-Pio) | 6 | PASS |
-| Deanjb3 | [Deanjb3](https://github.com/Deanjb3) | 9 | PASS |
+| Deanjb3 | [Deanjb3](https://github.com/Deanjb3) | 10 | PASS |
 | ishaZaara | [ishaZaara](https://github.com/ishaZaara) | 9 | PASS |
 | JoyAanchalRose | [JoyAanchalRose](https://github.com/JoyAanchalRose) | 5 | PASS |
 | Ramya-9739 | [Ramya-9739](https://github.com/Ramya-9739) | 12 | PASS |
@@ -36,7 +36,7 @@
 | adisankar-oss | [adisankar-oss](https://github.com/adisankar-oss) | 9 | PASS |
 | AnnmarieVinish | [AnnmarieVinish](https://github.com/AnnmarieVinish) | 14 | PASS |
 | AnamiiiikaM | [AnamiiiikaM](https://github.com/AnamiiiikaM) | 10 | PASS |
-| SREEHARIS16 | [SREEHARIS16](https://github.com/SREEHARIS16) | 15 | PASS |
+| SREEHARIS16 | [SREEHARIS16](https://github.com/SREEHARIS16) | 16 | PASS |
 | chrisbaptist07 | [chrisbaptist07](https://github.com/chrisbaptist07) | 22 | PASS |
 | sajidarryl | [sajidarryl](https://github.com/sajidarryl) | 3 | FAIL |
 | annmary-aaa | [annmary-aaa](https://github.com/annmary-aaa) | 17 | PASS |
@@ -100,6 +100,6 @@
 | elizamiriampaul | [elizamiriampaul](https://github.com/elizamiriampaul) | 11 | PASS |
 | lijo6666 | [lijo6666](https://github.com/lijo6666) | 9 | PASS |
 | moonknight96 | [moonknight96](https://github.com/moonknight96) | 3 | FAIL |
-| Istiaq-Alam | [Istiaq-Alam](https://github.com/Istiaq-Alam) | 69 | FAIL |
-| bbpatil | [bbpatil](https://github.com/bbpatil) | 551 | FAIL |
+| Istiaq-Alam | [Istiaq-Alam](https://github.com/Istiaq-Alam) | 70 | FAIL |
+| bbpatil | [bbpatil](https://github.com/bbpatil) | 552 | FAIL |
 | abinshajumi7 | [abinshajumi7](https://github.com/abinshajumi7) | 15 | FAIL |
