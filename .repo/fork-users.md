@@ -10,7 +10,6 @@
 | jonvikboi | [jonvikboi](https://github.com/jonvikboi) | 33 | PASS |
 | EVAN-KS | [EVAN-KS](https://github.com/EVAN-KS) | 4 | PASS |
 | Soumya-code-ai | [Soumya-code-ai](https://github.com/Soumya-code-ai) | 15 | PASS |
-| Dineshbaburs | [Dineshbaburs](https://github.com/Dineshbaburs) | 23 | PASS |
 | B3ttina | [B3ttina](https://github.com/B3ttina) | 11 | PASS |
 | AdithyaRaj672 | [AdithyaRaj672](https://github.com/AdithyaRaj672) | 19 | PASS |
 | Allanpremm | [Allanpremm](https://github.com/Allanpremm) | 13 | PASS |
@@ -30,7 +29,7 @@
 | Nandana-19 | [Nandana-19](https://github.com/Nandana-19) | 6 | PASS |
 | Kavin-cse | [Kavin-cse](https://github.com/Kavin-cse) | 32 | PASS |
 | SharonC-droid | [SharonC-droid](https://github.com/SharonC-droid) | 11 | PASS |
-| dan-jose2006 | [dan-jose2006](https://github.com/dan-jose2006) | 23 | PASS |
+| dan-jose2006 | [dan-jose2006](https://github.com/dan-jose2006) | 24 | PASS |
 | Joel-jarn | [Joel-jarn](https://github.com/Joel-jarn) | 25 | PASS |
 | KARTHIK-RAJEEV | [KARTHIK-RAJEEV](https://github.com/KARTHIK-RAJEEV) | 11 | PASS |
 | adisankar-oss | [adisankar-oss](https://github.com/adisankar-oss) | 9 | PASS |
@@ -56,14 +55,14 @@
 | AvrelPinto | [AvrelPinto](https://github.com/AvrelPinto) | 7 | PASS |
 | Melwin-Thomas | [Melwin-Thomas](https://github.com/Melwin-Thomas) | 11 | PASS |
 | AlenSaijo | [AlenSaijo](https://github.com/AlenSaijo) | 11 | PASS |
-| JohnJoby2006 | [JohnJoby2006](https://github.com/JohnJoby2006) | 18 | PASS |
+| JohnJoby2006 | [JohnJoby2006](https://github.com/JohnJoby2006) | 19 | PASS |
 | Sreesanth200677 | [Sreesanth200677](https://github.com/Sreesanth200677) | 9 | PASS |
 | Ashweljohn | [Ashweljohn](https://github.com/Ashweljohn) | 20 | PASS |
 | Tiswin-Saji | [Tiswin-Saji](https://github.com/Tiswin-Saji) | 10 | PASS |
 | BasudevDileep | [BasudevDileep](https://github.com/BasudevDileep) | 12 | PASS |
 | AthreyRaj | [AthreyRaj](https://github.com/AthreyRaj) | 19 | FAIL |
 | shayliz | [shayliz](https://github.com/shayliz) | 18 | FAIL |
-| MichelleDevasia | [MichelleDevasia](https://github.com/MichelleDevasia) | 22 | PASS |
+| MichelleDevasia | [MichelleDevasia](https://github.com/MichelleDevasia) | 23 | PASS |
 | Angela-Domingo | [Angela-Domingo](https://github.com/Angela-Domingo) | 10 | PASS |
 | jessicanalinipaully | [jessicanalinipaully](https://github.com/jessicanalinipaully) | 15 | PASS |
 | Prash-2402 | [Prash-2402](https://github.com/Prash-2402) | 28 | FAIL |
