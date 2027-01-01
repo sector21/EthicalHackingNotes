@@ -62,10 +62,10 @@
 | BasudevDileep | [BasudevDileep](https://github.com/BasudevDileep) | 12 | PASS |
 | AthreyRaj | [AthreyRaj](https://github.com/AthreyRaj) | 19 | FAIL |
 | shayliz | [shayliz](https://github.com/shayliz) | 18 | FAIL |
-| MichelleDevasia | [MichelleDevasia](https://github.com/MichelleDevasia) | 24 | PASS |
+| MichelleDevasia | [MichelleDevasia](https://github.com/MichelleDevasia) | 25 | PASS |
 | Angela-Domingo | [Angela-Domingo](https://github.com/Angela-Domingo) | 10 | PASS |
 | jessicanalinipaully | [jessicanalinipaully](https://github.com/jessicanalinipaully) | 15 | PASS |
-| Prash-2402 | [Prash-2402](https://github.com/Prash-2402) | 29 | FAIL |
+| Prash-2402 | [Prash-2402](https://github.com/Prash-2402) | 28 | FAIL |
 | Prisha-11-07 | [Prisha-11-07](https://github.com/Prisha-11-07) | 12 | PASS |
 | Aksa-006 | [Aksa-006](https://github.com/Aksa-006) | 4 | PASS |
 | SanjanaSudhir | [SanjanaSudhir](https://github.com/SanjanaSudhir) | 8 | PASS |
@@ -100,5 +100,5 @@
 | lijo6666 | [lijo6666](https://github.com/lijo6666) | 9 | PASS |
 | moonknight96 | [moonknight96](https://github.com/moonknight96) | 3 | FAIL |
 | Istiaq-Alam | [Istiaq-Alam](https://github.com/Istiaq-Alam) | 70 | FAIL |
-| bbpatil | [bbpatil](https://github.com/bbpatil) | 553 | FAIL |
+| bbpatil | [bbpatil](https://github.com/bbpatil) | 554 | FAIL |
 | abinshajumi7 | [abinshajumi7](https://github.com/abinshajumi7) | 15 | FAIL |
